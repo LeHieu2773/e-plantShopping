@@ -1,0 +1,185 @@
+/* ============================================================
+   FILE: src/components/AboutUs.css
+   ============================================================ */
+.about-us-container {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #f0f7f0 0%, #e8f0e8 100%);
+}
+
+.about-us-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 50px 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.about-us-content h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    color: #2d5a2d;
+    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.about-us-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #4caf50, #2d5a2d);
+    margin: 0 auto 40px auto;
+    border-radius: 2px;
+}
+
+.about-us-section {
+    margin-bottom: 50px;
+}
+
+.about-us-section h2 {
+    font-size: 1.8rem;
+    color: #2d5a2d;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.about-us-section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 12px;
+}
+
+/* Values Grid */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.value-card {
+    background: #f8fbf8;
+    padding: 28px 20px;
+    border-radius: 16px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #e8f0e8;
+}
+
+.value-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(45, 90, 45, 0.12);
+}
+
+.value-icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.value-card h3 {
+    font-size: 1.2rem;
+    color: #2d5a2d;
+    margin-bottom: 8px;
+}
+
+.value-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Team Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.team-member {
+    text-align: center;
+    padding: 20px 12px;
+    background: #f8fbf8;
+    border-radius: 16px;
+    border: 1px solid #e8f0e8;
+    transition: transform 0.2s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-3px);
+}
+
+.team-avatar {
+    font-size: 3.2rem;
+    margin-bottom: 8px;
+}
+
+.team-member h4 {
+    font-size: 1.1rem;
+    color: #2d5a2d;
+    margin-bottom: 4px;
+}
+
+.team-member p {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0;
+}
+
+/* Contact Section */
+.contact-section {
+    background: #f8fbf8;
+    padding: 30px 30px;
+    border-radius: 16px;
+    border: 1px solid #e8f0e8;
+    margin-bottom: 0;
+}
+
+.contact-section p {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.contact-section strong {
+    color: #2d5a2d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-us-content {
+        padding: 30px 20px;
+    }
+
+    .about-us-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .about-us-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-us-content h1 {
+        font-size: 1.8rem;
+    }
+}

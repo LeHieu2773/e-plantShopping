@@ -1,0 +1,61 @@
+/* ============================================================
+   FILE: src/index.css
+   ============================================================ */
+/* Minimal global styles - App.css handles most styling */
+:root {
+    --primary: #2d5a2d;
+    --primary-light: #4caf50;
+    --bg: #fafcfa;
+    --card-bg: #ffffff;
+    --text: #222;
+    --text-light: #666;
+    --border: #e8f0e8;
+    --shadow: rgba(0, 0, 0, 0.06);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utility to hide scrollbar but keep scroll */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f5f0;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #b8d0b8;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8fb08f;
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #4caf50;
+    outline-offset: 2px;
+}
+
+/* Smooth transitions for all interactive elements */
+button,
+a,
+img {
+    transition: all 0.2s ease;
+}

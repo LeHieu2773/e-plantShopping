@@ -1,0 +1,185 @@
+/* ============================================================
+   FILE: src/components/Navbar.css
+   ============================================================ */
+.navbar {
+    background: #ffffff;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #2d5a2d;
+    transition: color 0.2s ease;
+}
+
+.navbar-brand:hover {
+    color: #1e3e1e;
+}
+
+.brand-icon {
+    font-size: 1.8rem;
+}
+
+.brand-name {
+    letter-spacing: -0.3px;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 18px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    font-size: 1rem;
+    border-radius: 30px;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    background: #f0f7f0;
+    color: #2d5a2d;
+}
+
+.nav-link.active {
+    background: #2d5a2d;
+    color: #ffffff;
+}
+
+.nav-link.active:hover {
+    background: #1e3e1e;
+    color: #ffffff;
+}
+
+.cart-link {
+    padding: 8px 16px 8px 12px;
+    position: relative;
+}
+
+.cart-icon {
+    font-size: 1.2rem;
+}
+
+.cart-label {
+    margin-left: 2px;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #e74c3c;
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(231, 76, 60, 0.4);
+}
+
+/* Mobile hamburger - we'll keep it simple with responsive */
+@media (max-width: 768px) {
+    .navbar-container {
+        padding: 0 16px;
+        height: 60px;
+        flex-wrap: wrap;
+    }
+
+    .brand-name {
+        font-size: 1rem;
+    }
+
+    .navbar-links {
+        gap: 4px;
+    }
+
+    .nav-link {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+
+    .cart-label {
+        display: none;
+    }
+
+    .cart-link {
+        padding: 6px 10px;
+    }
+
+    .cart-badge {
+        width: 18px;
+        height: 18px;
+        font-size: 0.6rem;
+        top: -2px;
+        right: -2px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-container {
+        height: 56px;
+    }
+
+    .brand-name {
+        font-size: 0.85rem;
+    }
+
+    .brand-icon {
+        font-size: 1.4rem;
+    }
+
+    .nav-link {
+        padding: 4px 10px;
+        font-size: 0.78rem;
+    }
+
+    .nav-link.active {
+        background: transparent;
+        color: #2d5a2d;
+        font-weight: 700;
+    }
+
+    .nav-link.active::after {
+        content: "";
+        position: absolute;
+        bottom: 2px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 20px;
+        height: 3px;
+        background: #2d5a2d;
+        border-radius: 2px;
+    }
+}
